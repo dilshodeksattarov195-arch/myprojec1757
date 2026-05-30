@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymentpetch",
+        "uuid": 13940038,
+        "checksum": "6jr4n8"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
